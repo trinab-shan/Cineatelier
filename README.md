@@ -1,8 +1,8 @@
-# DEVIRADHAMANI INSTITUTE OF FILM TECHNOLOGY
+# INSTITUTE OF FILM TECHNOLOGY
 
 ## Project overview
 
-This repository contains the Next.js website and preliminary-submission backend for DEVIRADHAMANI INSTITUTE OF FILM TECHNOLOGY. The website presents the institute, filmmaking disciplines and learning opportunities. It also accepts preliminary applications and contact enquiries through server-side API Route Handlers.
+This repository contains the Next.js website and preliminary-submission backend for INSTITUTE OF FILM TECHNOLOGY. The website presents the institute, filmmaking disciplines and learning opportunities. It also accepts preliminary applications and contact enquiries through server-side API Route Handlers.
 
 An application is a preliminary enquiry, not final admission. The system does not provide applicant accounts or sign-in.
 
