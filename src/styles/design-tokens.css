@@ -1,0 +1,110 @@
+:root {
+  /* =========================================================
+     1. COLOUR SYSTEM (Exact 9 Brand Tokens)
+     ========================================================= */
+  --color-obsidian: #080908;
+  --color-charcoal: #151514;
+  --color-forest-shadow: #151914;
+  --color-antique-gold: #c5a15a;
+  --color-muted-bronze: #927247;
+  --color-deep-burgundy: #3b2021;
+  --color-burnt-wine: #672f31;
+  --color-warm-ivory: #e9dfc5;
+  --color-soft-white: #f4f2ed;
+
+  /* Semantic Surface & Text Aliases */
+  --bg-primary: var(--color-obsidian);
+  --bg-surface: var(--color-charcoal);
+  --bg-elevated: var(--color-forest-shadow);
+  --text-primary: var(--color-soft-white);
+  --text-ivory: var(--color-warm-ivory);
+  --text-muted: rgba(233, 223, 197, 0.68);
+  --accent-gold: var(--color-antique-gold);
+  --accent-bronze: var(--color-muted-bronze);
+  --accent-burgundy: var(--color-deep-burgundy);
+  --accent-wine: var(--color-burnt-wine);
+
+  /* =========================================================
+     2. TYPOGRAPHY SYSTEM
+     ========================================================= */
+  --font-script: "Beau Rivage", cursive;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Anton", Impact, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+
+  /* Fluid Responsive Type Scale */
+  --text-hero: clamp(3.5rem, 8vw + 1rem, 11.25rem);        /* ~56px -> 180px */
+  --text-section: clamp(2.35rem, 4.5vw + 0.75rem, 6.875rem); /* ~38px -> 110px */
+  --text-editorial: clamp(1.875rem, 2.8vw + 0.75rem, 5rem);  /* 30px -> 80px */
+  --text-supporting: clamp(1.25rem, 1.4vw + 0.7rem, 2.5rem); /* 20px -> 40px */
+  --text-body: clamp(0.9375rem, 0.25vw + 0.875rem, 1.125rem); /* 15px -> 18px */
+  --text-label: clamp(0.625rem, 0.2vw + 0.575rem, 0.8125rem); /* 10px -> 13px */
+
+  /* Line Heights & Letter Spacing */
+  --leading-display: 0.92;
+  --leading-editorial: 1.08;
+  --leading-supporting: 1.25;
+  --leading-body: 1.68;
+  --tracking-display: 0.02em;
+  --tracking-editorial: -0.01em;
+  --tracking-label: 0.22em;
+
+  /* =========================================================
+     3. SPACING & LAYOUT TOKENS
+     ========================================================= */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  --section-py: clamp(4.5rem, 8vw, 9rem);
+  --section-py-lg: clamp(6rem, 10vw, 11rem);
+  --container-narrow: 70rem;   /* 1120px */
+  --container-max: 90rem;      /* 1440px */
+  --container-wide: 100rem;    /* 1600px */
+  --gutter-x: clamp(1.25rem, 4vw, 4rem);
+  --grid-gap-sm: clamp(1rem, 2vw, 1.5rem);
+  --grid-gap-md: clamp(1.5rem, 3vw, 2.5rem);
+  --grid-gap-lg: clamp(2rem, 4.5vw, 4rem);
+
+  /* =========================================================
+     4. BORDERS, RADII & GRADIENTS
+     ========================================================= */
+  --border-subtle: rgba(233, 223, 197, 0.1);
+  --border-ivory: rgba(233, 223, 197, 0.22);
+  --border-gold: rgba(197, 161, 90, 0.36);
+  --border-burgundy: rgba(103, 47, 49, 0.45);
+
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 9999px;
+
+  --gradient-obsidian-charcoal: linear-gradient(180deg, #080908 0%, #151514 100%);
+  --gradient-charcoal-forest: linear-gradient(135deg, #151514 0%, #151914 100%);
+  --gradient-burgundy-charcoal: linear-gradient(135deg, #3b2021 0%, #151514 72%, #080908 100%);
+  --gradient-bronze-gold: linear-gradient(
+    135deg,
+    rgba(146, 114, 71, 0.16) 0%,
+    rgba(197, 161, 90, 0.28) 100%
+  );
+
+  /* =========================================================
+     5. GLASSMORPHISM TOKENS
+     ========================================================= */
+  --glass-bg: rgba(18, 18, 17, 0.62);
+  --glass-bg-scrolled: rgba(12, 12, 11, 0.82);
+  --glass-bg-fallback: rgba(21, 21, 20, 0.94);
+  --glass-blur: blur(18px) saturate(125%);
+  --glass-border: 1px solid rgba(233, 223, 197, 0.12);
+  --glass-border-gold: 1px solid rgba(197, 161, 90, 0.28);
+  --glass-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
+}

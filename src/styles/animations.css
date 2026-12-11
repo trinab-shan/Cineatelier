@@ -1,0 +1,87 @@
+:root {
+  /* =========================================================
+     MOTION TOKENS (Level 2 — Restrained & Editorial)
+     ========================================================= */
+  --duration-fast: 220ms;
+  --duration-base: 420ms;
+  --duration-slow: 750ms;
+  --duration-cinematic: 1100ms;
+
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-subtle: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --transition-color: color var(--duration-fast) var(--ease-subtle),
+    background-color var(--duration-fast) var(--ease-subtle),
+    border-color var(--duration-fast) var(--ease-subtle);
+  --transition-transform: transform var(--duration-base) var(--ease-cinematic);
+  --transition-glass: background-color var(--duration-base) var(--ease-subtle),
+    border-color var(--duration-base) var(--ease-subtle),
+    box-shadow var(--duration-base) var(--ease-subtle);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0.01ms;
+    --duration-base: 0.01ms;
+    --duration-slow: 0.01ms;
+    --duration-cinematic: 0.01ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =========================================================
+   CINEMATIC FILMSTRIP MARQUEE ANIMATIONS (Pure CSS)
+   ========================================================= */
+@keyframes filmstrip-rtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes filmstrip-ltr {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-filmstrip-rtl {
+  animation: filmstrip-rtl 42s linear infinite;
+  will-change: transform;
+}
+
+.animate-filmstrip-ltr {
+  animation: filmstrip-ltr 42s linear infinite;
+  will-change: transform;
+}
+
+/* =========================================================
+   METALLIC GOLD LIGHT-SWEEP (Vision & Mission Feature Panel)
+   ========================================================= */
+@keyframes gold-light-sweep {
+  0% {
+    transform: translate3d(-120%, 0, 0) skewX(-18deg);
+  }
+  100% {
+    transform: translate3d(220%, 0, 0) skewX(-18deg);
+  }
+}
+
+.animate-gold-sweep {
+  animation: gold-light-sweep 7.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  will-change: transform;
+}
